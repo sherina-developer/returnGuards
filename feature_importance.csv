@@ -1,0 +1,6 @@
+Feature,Importance
+delivery_delay,0.531276119679569
+customer_risk_score,0.41693047839924013
+price,0.0184650403849684
+freight_value,0.016880402603610258
+payment_value,0.016447958932612288

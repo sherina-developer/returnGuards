@@ -1,0 +1,14 @@
+Original Dataset Bias:
+Male Positive Rate: 0.306
+Female Positive Rate: 0.109
+Difference (Bias): 0.196
+
+Logistic Regression Predictions Bias:
+Male Positive Rate: 0.169
+Female Positive Rate: 0.050
+Difference (Bias): 0.119
+
+Decision Tree Predictions Bias:
+Male Positive Rate: 0.303
+Female Positive Rate: 0.116
+Difference (Bias): 0.187
