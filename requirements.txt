@@ -1,7 +1,7 @@
 pandas
-numpy>=2.0
-scikit-learn>=1.6
-joblib
+numpy==2.2.3
+scikit-learn==1.7.2
+joblib==1.5.3
 matplotlib
 seaborn
 streamlit==1.54.0
