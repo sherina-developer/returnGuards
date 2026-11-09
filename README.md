@@ -14,7 +14,11 @@ pip install -r requirements.txt
 python train_pipeline.py
 ```
 
-This generates:
+The training pipeline uses the five raw Olist CSV files in `dataset/` when they
+are available. If they are absent, it trains from the included
+`return_risk_dataset.csv` file.
+
+Training generates or refreshes:
 - `returnguard_gradient_boosting.pkl`
 - `return_risk_dataset.csv`
 - `customer_profiles.csv`
